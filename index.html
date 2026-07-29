@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4">
+  </script>
+<link rel="stylesheet" href="./css/style.css">
+  <style type="text/tailwindcss">
+   
+  </style>
+
+
+  <link rel="shortcut icon" href="./img/world-map_.png" type="image/png">   
+
+
+
+    <title>Carrusel de las 10 mejores ciudades</title>
+</head>
+<body class="bg-blue-950">
+    <div class= "flex items-center  justify-center min-h-screen">
+        <div class=" bg-white p-8 rounded-2xl w-full max-w-xl shadow-2xl">
+            <h1 class="text-blue-950 font-bold text-center text-3xl flex-1">Las 10 mejores ciudades para visitar (Forbes 2026)🌎 <button class="cursor-pointer disabled:opacity-50" onclick="play()" type="button"><img  class="inline border-1 rounded" src="./img/play.png" alt="Reproducir carrusel"></button> <button class="cursor-pointer disabled:opacity-50" onclick="stop()" type="button"><img  class="inline border-1 rounded" src="./img/stop.png" alt="Detener carrusel"></button>
+              </h1>
+            <br>
+
+  <div class="flex items-center">
+    <div >
+      <button class="flex-1 px-4 py-1 my-1 cursor-pointer disabled:opacity-50 text-3xl" onclick="inicio()" type="button"> ⏮️ </button></div>
+    <div>
+      <button class="flex-1 px-4 py-1 my-1 cursor-pointer disabled:opacity-50 text-3xl" onclick="disminuir()" type="button"> ◀️</button>
+    </div>
+
+    <div>
+      <p class="flex-3 text-center font-serif text-cyan-700">
+          <img id="imagencd" src="./img/mundo.jpg" alt="imagen del mundo"></p>
+      <br>
+      <h2 class="text-center" id="titulo"><strong>¡Que comience el conteo!🏴</strong></h2> 
+      <p id="name"></p>
+      <p id="country"></p>
+      <p id="population"></p>
+      <p id="language"></p>
+      <p id="attractions"></p>
+    </div>
+      
+    <div>      
+      <button class="flex-1 px-4 py-1 my-1 cursor-pointer disabled:opacity-50 text-3xl" onclick="aumentar()" type="button">▶️</button>
+    </div>
+    <div>
+      <button class="flex-1 px-4 py-1 my-1 cursor-pointer disabled:opacity-50 text-3xl" onclick="fin()" type="button"> ⏭️ </button>
+    </div>
+    <hr> 
+</div>
+</div>
+</div>
+
+<script src="./js/app.js"></script>
+
+</body>
+</html>
